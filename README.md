@@ -16,9 +16,16 @@ om nieuwe Python-concepten te oefenen en vast te leggen.
   - Eigen uitzonderingen
   - `try`/`except`
   - Een oefening met een dierenfamilie
+- [`notes/read and write files.ipynb`](notes/read%20and%20write%20files.ipynb)
+  - Bestanden openen en sluiten
+  - Context managers
+  - `mode` en `encoding`
+  - Bestanden lezen en schrijven
+  - De cursor verplaatsen met `seek()`
+  - Tekst toevoegen met `append`
 
-De map `data/` is bedoeld voor gegevens die in toekomstige oefeningen worden
-gebruikt.
+De map `data/` bevat gegevens voor de oefeningen, waaronder
+`bestand_1.txt` voor het notebook over lezen en schrijven van bestanden.
 
 ## Notebook openen
 
