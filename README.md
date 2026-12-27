@@ -16,6 +16,11 @@ om nieuwe Python-concepten te oefenen en vast te leggen.
   - Eigen uitzonderingen
   - `try`/`except`
   - Een oefening met een dierenfamilie
+  - Dataklasses met `@dataclass`
+  - Verschillen tussen dataklasses en standaardklassen
+  - Automatische `__repr__` en `__eq__` in dataklasses
+  - Handmatige implementatie van `__repr__` en `__eq__`
+  - Alternatieven voor dataklasses
 - [`notes/read and write files.ipynb`](notes/read%20and%20write%20files.ipynb)
   - Bestanden openen en sluiten
   - Context managers
